@@ -1,6 +1,8 @@
-# Personal Running Tracker (PRT) System
+<p align="center">
+  <img src="assets/icon-192.png" width="96" alt="PRT System Icon">
+</p>
 
-![PRT System Icon](assets/icon-192.png)
+<h1 align="center">Personal Running Tracker (PRT) System</h1>
 
 PRT System is a web-based running and event management prototype developed for a Final Year Project. The system supports runners, event managers, and administrators through GPS run tracking, event registration, event approval, NFC-assisted physical event verification, Google Fit synchronization, Stripe payment, and dashboard analytics.
 
@@ -23,43 +25,96 @@ PRT System is designed to support running activities and event participation in 
 
 ## System Screenshots
 
+Click any screenshot to view it in full size.
+
 ### Authentication
 
-| Login | Register | Forgot Password |
-| --- | --- | --- |
-| ![Login page](docs/screenshots/login.png) | ![Register page](docs/screenshots/register.png) | ![Forgot password page](docs/screenshots/forgot-password.png) |
+<table>
+  <tr>
+    <td align="center"><strong>Login</strong></td>
+    <td align="center"><strong>Register</strong></td>
+    <td align="center"><strong>Forgot Password</strong></td>
+  </tr>
+  <tr>
+    <td><a href="docs/screenshots/login.png"><img src="docs/screenshots/login.png" width="240" alt="Login page"></a></td>
+    <td><a href="docs/screenshots/register.png"><img src="docs/screenshots/register.png" width="240" alt="Register page"></a></td>
+    <td><a href="docs/screenshots/forgot-password.png"><img src="docs/screenshots/forgot-password.png" width="240" alt="Forgot password page"></a></td>
+  </tr>
+</table>
 
 ### Runner Module
 
-| Home Dashboard | Events | Event Details |
-| --- | --- | --- |
-| ![Runner home dashboard](docs/screenshots/runner-home.png) | ![Runner event listing](docs/screenshots/runner-events.png) | ![Runner event details](docs/screenshots/runner-event-detail.png) |
-
-| My Events | Run History | Run Details |
-| --- | --- | --- |
-| ![Runner joined events](docs/screenshots/runner-my-events.png) | ![Runner history page](docs/screenshots/runner-history.png) | ![Runner run details](docs/screenshots/runner-run-details.png) |
-
-| Profile | Edit Profile |
-| --- | --- |
-| ![Runner profile](docs/screenshots/runner-profile.png) | ![Runner edit profile](docs/screenshots/runner-edit-profile.png) |
+<table>
+  <tr>
+    <td align="center"><strong>Home Dashboard</strong></td>
+    <td align="center"><strong>Events</strong></td>
+    <td align="center"><strong>Event Details</strong></td>
+  </tr>
+  <tr>
+    <td><a href="docs/screenshots/runner-home.png"><img src="docs/screenshots/runner-home.png" width="240" alt="Runner home dashboard"></a></td>
+    <td><a href="docs/screenshots/runner-events.png"><img src="docs/screenshots/runner-events.png" width="240" alt="Runner event listing"></a></td>
+    <td><a href="docs/screenshots/runner-event-detail.png"><img src="docs/screenshots/runner-event-detail.png" width="240" alt="Runner event details"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>My Events</strong></td>
+    <td align="center"><strong>Run History</strong></td>
+    <td align="center"><strong>Run Details</strong></td>
+  </tr>
+  <tr>
+    <td><a href="docs/screenshots/runner-my-events.png"><img src="docs/screenshots/runner-my-events.png" width="240" alt="Runner joined events"></a></td>
+    <td><a href="docs/screenshots/runner-history.png"><img src="docs/screenshots/runner-history.png" width="240" alt="Runner history page"></a></td>
+    <td><a href="docs/screenshots/runner-run-details.png"><img src="docs/screenshots/runner-run-details.png" width="240" alt="Runner run details"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Profile</strong></td>
+    <td align="center"><strong>Edit Profile</strong></td>
+    <td align="center"><strong>Progress Views</strong></td>
+  </tr>
+  <tr>
+    <td><a href="docs/screenshots/runner-profile.png"><img src="docs/screenshots/runner-profile.png" width="240" alt="Runner profile"></a></td>
+    <td><a href="docs/screenshots/runner-edit-profile.png"><img src="docs/screenshots/runner-edit-profile.png" width="240" alt="Runner edit profile"></a></td>
+    <td><a href="docs/screenshots/runner-my-events.png"><img src="docs/screenshots/runner-my-events.png" width="240" alt="Runner progress view"></a></td>
+  </tr>
+</table>
 
 ### Event Manager Module
 
-| Manager Analytics Dashboard | Create Event |
-| --- | --- |
-| ![Manager analytics dashboard](docs/screenshots/manager-dashboard.png) | ![Manager create event page](docs/screenshots/manager-create-event.png) |
+<table>
+  <tr>
+    <td align="center"><strong>Manager Analytics Dashboard</strong></td>
+    <td align="center"><strong>Create Event</strong></td>
+  </tr>
+  <tr>
+    <td><a href="docs/screenshots/manager-dashboard.png"><img src="docs/screenshots/manager-dashboard.png" width="380" alt="Manager analytics dashboard"></a></td>
+    <td><a href="docs/screenshots/manager-create-event.png"><img src="docs/screenshots/manager-create-event.png" width="380" alt="Manager create event page"></a></td>
+  </tr>
+</table>
 
 ### Admin Module
 
-| Admin Dashboard | Event Review |
-| --- | --- |
-| ![Admin dashboard](docs/screenshots/admin-dashboard.png) | ![Admin event review page](docs/screenshots/admin-event-details.png) |
+<table>
+  <tr>
+    <td align="center"><strong>Admin Dashboard</strong></td>
+    <td align="center"><strong>Event Review</strong></td>
+  </tr>
+  <tr>
+    <td><a href="docs/screenshots/admin-dashboard.png"><img src="docs/screenshots/admin-dashboard.png" width="380" alt="Admin dashboard"></a></td>
+    <td><a href="docs/screenshots/admin-event-details.png"><img src="docs/screenshots/admin-event-details.png" width="380" alt="Admin event review page"></a></td>
+  </tr>
+</table>
 
 ### Payment Flow
 
-| Stripe Sandbox Payment | Payment Success |
-| --- | --- |
-| ![Stripe sandbox payment gateway](docs/screenshots/payment-gateway-sandbox.png) | ![Payment success page](docs/screenshots/payment-success.png) |
+<table>
+  <tr>
+    <td align="center"><strong>Stripe Sandbox Payment</strong></td>
+    <td align="center"><strong>Payment Success</strong></td>
+  </tr>
+  <tr>
+    <td><a href="docs/screenshots/payment-gateway-sandbox.png"><img src="docs/screenshots/payment-gateway-sandbox.png" width="320" alt="Stripe sandbox payment gateway"></a></td>
+    <td><a href="docs/screenshots/payment-success.png"><img src="docs/screenshots/payment-success.png" width="320" alt="Payment success page"></a></td>
+  </tr>
+</table>
 
 ## User Roles
 
