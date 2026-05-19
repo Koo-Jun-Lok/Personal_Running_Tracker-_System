@@ -1,6 +1,12 @@
-# PRT System
+# Personal Running Tracker (PRT) System
+
+![PRT System Icon](assets/icon-192.png)
 
 PRT System is a web-based running and event management prototype developed for a Final Year Project. The system supports runners, event managers, and administrators through GPS run tracking, event registration, event approval, NFC-assisted physical event verification, Google Fit synchronization, Stripe payment, and dashboard analytics.
+
+## Overview
+
+PRT System is designed to support running activities and event participation in one platform. Runners can track their running progress, join physical or virtual events, and view activity history. Event managers can create and monitor events, while administrators can approve event submissions and verify completed runs.
 
 ## Key Features
 
@@ -17,19 +23,43 @@ PRT System is a web-based running and event management prototype developed for a
 
 ## System Screenshots
 
-> Screenshots should be placed in `docs/screenshots/`.
+### Authentication
 
-| Login | Runner Home |
-| --- | --- |
-| ![Login page](docs/screenshots/login.png) | ![Runner home dashboard](docs/screenshots/runner-home.png) |
+| Login | Register | Forgot Password |
+| --- | --- | --- |
+| ![Login page](docs/screenshots/login.png) | ![Register page](docs/screenshots/register.png) | ![Forgot password page](docs/screenshots/forgot-password.png) |
 
-| Run Tracking | Runner History |
-| --- | --- |
-| ![GPS run tracking page](docs/screenshots/run-tracking.png) | ![Runner history page](docs/screenshots/runner-history.png) |
+### Runner Module
 
-| Manager Dashboard | Admin Dashboard |
+| Home Dashboard | Events | Event Details |
+| --- | --- | --- |
+| ![Runner home dashboard](docs/screenshots/runner-home.png) | ![Runner event listing](docs/screenshots/runner-events.png) | ![Runner event details](docs/screenshots/runner-event-detail.png) |
+
+| My Events | Run History | Run Details |
+| --- | --- | --- |
+| ![Runner joined events](docs/screenshots/runner-my-events.png) | ![Runner history page](docs/screenshots/runner-history.png) | ![Runner run details](docs/screenshots/runner-run-details.png) |
+
+| Profile | Edit Profile |
 | --- | --- |
-| ![Manager analytics dashboard](docs/screenshots/manager-dashboard.png) | ![Admin dashboard](docs/screenshots/admin-dashboard.png) |
+| ![Runner profile](docs/screenshots/runner-profile.png) | ![Runner edit profile](docs/screenshots/runner-edit-profile.png) |
+
+### Event Manager Module
+
+| Manager Analytics Dashboard | Create Event |
+| --- | --- |
+| ![Manager analytics dashboard](docs/screenshots/manager-dashboard.png) | ![Manager create event page](docs/screenshots/manager-create-event.png) |
+
+### Admin Module
+
+| Admin Dashboard | Event Review |
+| --- | --- |
+| ![Admin dashboard](docs/screenshots/admin-dashboard.png) | ![Admin event review page](docs/screenshots/admin-event-details.png) |
+
+### Payment Flow
+
+| Stripe Sandbox Payment | Payment Success |
+| --- | --- |
+| ![Stripe sandbox payment gateway](docs/screenshots/payment-gateway-sandbox.png) | ![Payment success page](docs/screenshots/payment-success.png) |
 
 ## User Roles
 
