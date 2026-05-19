@@ -9,9 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://koo.codex-biz.com/prt_system/login.php">
-    <img src="https://img.shields.io/badge/Live_Demo-Visit_System-blue?style=for-the-badge" alt="Live Demo">
-  </a>
+  <a href="https://koo.codex-biz.com/prt_system/login.php">Live Demo</a>
 </p>
 
 PRT System is a web-based running and event management prototype developed for a Final Year Project. The system supports runners, event managers, and administrators through GPS run tracking, event registration, event approval, NFC-assisted physical event verification, Google Fit synchronization, Stripe payment, and dashboard analytics.
