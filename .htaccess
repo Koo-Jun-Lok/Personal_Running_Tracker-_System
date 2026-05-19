@@ -1,0 +1,3 @@
+<FilesMatch "^(app_config|config_api|db_connect|security)\.php$">
+    Require all denied
+</FilesMatch>

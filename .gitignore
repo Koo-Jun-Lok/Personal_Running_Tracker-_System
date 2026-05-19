@@ -1,0 +1,32 @@
+# Local/private configuration
+app_config.php
+
+# Runtime uploads and user-generated content
+uploads/*
+!uploads/.gitkeep
+!uploads/routes/
+uploads/routes/*
+!uploads/routes/.gitkeep
+!uploads/avatars/
+uploads/avatars/*
+!uploads/avatars/.gitkeep
+
+# Third-party dependencies
+vendor/
+stripe-php/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.cache
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Environment files
+.env
+.env.*
