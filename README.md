@@ -15,6 +15,22 @@ PRT System is a web-based running and event management prototype developed for a
 - Admin dashboard for user/event overview, event approval, and run verification.
 - PWA support through manifest and service worker files.
 
+## System Screenshots
+
+> Screenshots should be placed in `docs/screenshots/`.
+
+| Login | Runner Home |
+| --- | --- |
+| ![Login page](docs/screenshots/login.png) | ![Runner home dashboard](docs/screenshots/runner-home.png) |
+
+| Run Tracking | Runner History |
+| --- | --- |
+| ![GPS run tracking page](docs/screenshots/run-tracking.png) | ![Runner history page](docs/screenshots/runner-history.png) |
+
+| Manager Dashboard | Admin Dashboard |
+| --- | --- |
+| ![Manager analytics dashboard](docs/screenshots/manager-dashboard.png) | ![Admin dashboard](docs/screenshots/admin-dashboard.png) |
+
 ## User Roles
 
 | Role | Main Functions |
